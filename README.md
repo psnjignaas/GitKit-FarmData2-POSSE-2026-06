@@ -18,7 +18,7 @@ If you are interesting in contributing to the development of FarmData2 see the [
 
 Connect with the [FarmData2 community on Zulip](https://farmdata2.zulipchat.com/).
 
-If you are unfamiliar with [Zulip](https://zulip.com/) it is a group chat application that blends the benefits of threaded discussions with live chat. Zulip is relatively easy to use once you understand the key ideas of [streams and topics](https://zulip.com/help/about-streams-and-topics).
+If you are unfamiliar with [Zulip](https://zulip.com/) it's a group chat application that blends the benefits of threaded discussions with live chat. Zulip is relatively easy to use once you understand the key ideas of [streams and topics](https://zulip.com/help/about-streams-and-topics).
 
 ### History ###
 
